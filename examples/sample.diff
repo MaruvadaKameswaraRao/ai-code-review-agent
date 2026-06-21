@@ -1,0 +1,7 @@
++def load_customers(conn):
++    try:
++        sql = "select * from customers"
++        print(sql)
++        return conn.execute(sql).fetchall()
++    except:
++        return []
